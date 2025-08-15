@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fiesta de la Antioqueñidad INEM 2025 – La Pintada</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fffaf0;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(45deg, #ffcc00, #ff6600);
+            color: white;
+            padding: 20px 0;
+            text-align: center;
+            box-shadow: 0px 3px 8px rgba(0,0,0,0.3);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin: 0;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            margin-top: 5px;
+        }
+
+        nav {
+            background-color: #ff6600;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            padding: 10px 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 6px 12px;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #ffcc00;
+            color: black;
+        }
+
+        section {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        h2 {
+            color: #ff6600;
+            border-bottom: 3px solid #ffcc00;
+            padding-bottom: 5px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-top: 15px;
+        }
+
+        .card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.03);
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .card p {
+            padding: 15px;
+        }
+
+        footer {
+            background-color: #ff6600;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>FIESTA DE LA ANTIOQUEÑIDAD INEM 2025</h1>
+        <p>Municipio de La Pintada – Antioquia</p>
+    </header>
+
+    <nav>
+        <a href="#ubicacion">Ubicación</a>
+        <a href="#platos">Platos Típicos</a>
+        <a href="#turismo">Turismo</a>
+        <a href="#datos">Datos Curiosos</a>
+    </nav>
+
+    <section id="ubicacion">
+        <h2>Ubicación</h2>
+        <p>La Pintada es un hermoso municipio del suroeste antioqueño, bañado por el río Cauca y rodeado de montañas, balnearios y naturaleza. Es conocida como "La mejor esquina de Antioquia".</p>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.1737408898984!2d-75.608!3d5.747!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e4697cd9ffbfbcd%3A0x7a9162d4dd6edb6a!2sLa%20Pintada%2C%20Antioquia!5e0!3m2!1ses!2sco!4v1696600000000" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </section>
+
+    <section id="platos">
+        <h2>Platos Típicos</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="bandejapaisa.jpeg" alt="Bandeja Paisa">
+                <p>La bandeja paisa es uno de los platos más representativos de Antioquia, abundante y lleno de sabor.</p>
+            </div>
+            <div class="card">
+                <img src="sancocho.jpeg" alt="Sancocho Antioqueño">
+                <p>El sancocho antioqueño es un caldo espeso con yuca, plátano, papa y carne, ideal para reuniones familiares.</p>
+            </div>
+            <div class="card">
+                <img src="mazamorra.jpeg" alt="Mazamorra Antioqueña">
+                <p>La mazamorra antioqueña, acompañada de panela o bocadillo, es un postre tradicional y refrescante.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="turismo">
+        <h2>Turismo</h2>
+        <div class="grid">
+            <div class="card">
+                <img src="riocauca.jpeg" alt="Río Cauca en La Pintada">
+                <p>El Río Cauca es protagonista en el paisaje de La Pintada, ideal para actividades acuáticas y descanso.</p>
+            </div>
+            <div class="card">
+                <img src="balnerios.jpeg" alt="Balnearios Naturales">
+                <p>Los balnearios naturales son un atractivo turístico imperdible, perfectos para refrescarse en el calor.</p>
+            </div>
+            <div class="card">
+                <img src="montaña.jpeg" alt="Farallón de La Pintada">
+                <p>El Farallón de La Pintada es una maravilla natural que ofrece vistas únicas y senderos ecológicos.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="datos">
+        <h2>Datos Curiosos</h2>
+        <ul>
+            <li>Apodo: “La mejor esquina de Antioquia”.</li>
+            <li>Economía basada en turismo, ganadería y agricultura.</li>
+            <li>Fiestas del Turismo y la Ganadería en junio.</li>
+        </ul>
+    </section>
+
+    <footer>
+        <p>FIESTA DE LA ANTIOQUEÑIDAD INEM 2025 – La Pintada</p>
+    </footer>
+
+</body>
+</html>
